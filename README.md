@@ -16,7 +16,7 @@ In progress — building now.
 
 ## How to run
 
-Coming soon — code is being added step by step.
+Run `python students.py`
 
 ---
 
