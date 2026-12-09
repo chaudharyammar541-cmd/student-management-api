@@ -1,6 +1,7 @@
 # Student Management API - first small working code
 # This file keeps a simple list of students in memory.
-# It can add a student, show the list, and find one student by ID.
+# It can add a student, show the list, find one student by ID,
+# and delete one student by ID.
 
 students = []
 
@@ -29,9 +30,24 @@ def find_student(student_id):
     return None
 
 
+def delete_student(student_id):
+    # Remove one student by their ID number.
+    # Look through the list, one student at a time.
+    # If the ID matches, remove that student and give back True, which means "done".
+    # If no one matches, give back False, which means "not found".
+    for student in students:
+        if student["id"] == student_id:
+            students.remove(student)
+            return True
+    return False
+
+
 if __name__ == "__main__":
-    # Example: add two students, show the list, then find one by ID.
+    # Example: add two students, show the list, find one by ID,
+    # then delete one by ID and show the list again.
     add_student("Ammar Nadeem", 1)
     add_student("Ali Khan", 2)
     print(list_students())
     print(find_student(2))
+    print(delete_student(1))
+    print(list_students())
