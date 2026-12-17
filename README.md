@@ -1,22 +1,58 @@
 # Student Management API
 
-A simple backend API to manage students, courses, and grades.
+A simple Python project to manage students in memory.
 
-Built with Python, SQL, and REST APIs.
+This is a learning project. It practises the basic backend jobs — creating, reading, updating, and deleting records — using a Python list of dictionaries.
 
-## What it will do
+## Features
 
-- Add, view, update, and delete students
-- Manage courses
-- Record grades
-
-## Status
-
-In progress — building now.
+- Add a student with an ID and name
+- List all students
+- Find one student by ID
+- Update a student name by ID
+- Delete a student by ID
 
 ## How to run
 
-Run `python students.py`
+```bash
+python students.py
+```
+
+## Example output
+
+```text
+[{'id': 1, 'name': 'Ammar Nadeem'}, {'id': 2, 'name': 'Ali Khan'}]
+{'id': 2, 'name': 'Ali Khan'}
+True
+[{'id': 1, 'name': 'Ammar Nadeem'}, {'id': 2, 'name': 'Ali Ahmed'}]
+True
+[{'id': 2, 'name': 'Ali Ahmed'}]
+```
+
+## Tests
+
+```bash
+python -m unittest test_students.py
+```
+
+## What I learned
+
+- Using lists and dictionaries to store records
+- Writing small functions for each job
+- Searching records by ID
+- Updating and deleting records safely, with `True` / `False` results
+- Returning `None` when a record is not found
+- Writing simple automatic tests with `unittest`
+
+## Status
+
+Basic version complete, with tests.
+
+## Next improvements
+
+- Save students in a SQL database instead of memory
+- Add courses and grades
+- Turn the project into a REST API with FastAPI
 
 ---
 
